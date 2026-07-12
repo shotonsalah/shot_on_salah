@@ -1372,25 +1372,40 @@ img, video {
     }
 }
 
-
 /* ചെറിയ ബോക്സ് സൈസിനായി */
 .portfolio-card {
-    width: 500px; /* നിങ്ങൾക്ക് ആവശ്യമുള്ള സൈസ് ഇവിടെ മാറ്റാം */
-    height: 100%; /* 9:16 റേഷ്യോ ലഭിക്കാൻ */
-    /* border-radius: 30px; */
+    width: 100%;          /* ഫോണിൽ സ്ക്രീനിന്റെ മുഴുവൻ വീതിയും എടുക്കും */
+    max-width: 500px;     /* പക്ഷേ കമ്പ്യൂട്ടറിലോ വലിയ സ്ക്രീനിലോ 500px-ൽ കൂടുതൽ വലുതാകില്ല */
+    height: 100%;         /* 9:16 റേഷ്യോ ലഭിക്കാൻ */
     overflow: hidden;
     position: relative;
-    /* padding-left: 20px; */
-    
+    margin: 0 auto;       /* ബോക്സ് എപ്പോഴും സ്ക്രീനിന്റെ നടുവിലായി നിൽക്കാൻ */
 }
 
 /* വീഡിയോ കൃത്യമായി ഫിറ്റ് ചെയ്യാൻ */
 .portfolio-img {
-    /* padding-right: 100px; */
     width: 100%;
     height: 100%;
-    object-fit: cover; /* വീഡിയോ മുറിയാതെ ബോക്സിൽ ഫിറ്റ് ആകും */
+    object-fit: cover;    /* വീഡിയോ മുറിയാതെ ബോക്സിൽ ഫിറ്റ് ആകും */
 }
+/* ചെറിയ ബോക്സ് സൈസിനായി */
+/* .portfolio-card {
+    width: 500px; 
+    height: 100%; 
+    
+    overflow: hidden;
+    position: relative;
+   
+    
+}
+
+
+.portfolio-img {
+    
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+} */
 
 .contact-btn {
     display: inline-flex; /* ഐക്കണും ടെക്സ്റ്റും ഒരേ ലൈനിൽ വരാൻ */
