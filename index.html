@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Portfolio</title>
+    <meta name="description" content="A premium, monochromatic photography portfolio presentation showcasing editorial, fashion, and concept photography.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@200;300;400;500;700;900&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+    <!-- Left Sidebar Nav -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <line x1="4" y1="6" x2="20" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="4" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+        <div class="sidebar-middle">
+            <span class="vertical-text">PHOTOGRAPHY / VIDEOGRAPHY</span>
+        </div>
+        <div class="sidebar-bottom">
+            <div class="slide-indicator">
+                <span class="current-slide" id="current-slide">01</span>
+                <span class="divider">/</span>
+                <span class="total-slides">12</span>
+            </div>
+        </div>
+    </aside>
+    <!-- Full-Screen Menu Overlay -->
+    <div class="menu-overlay" id="menu-overlay">
+        <button class="menu-close" id="menu-close-btn" aria-label="Close Menu">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+                <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </button>
+        <nav class="menu-links">
+            <ul>
+                <li><a href="#hero" class="menu-link" data-slide="0">01. Home / </a></li>
+                <li><a href="#welcome" class="menu-link" data-slide="1">02. Welcome Portfolio</a></li>
+                <li><a href="#concept" class="menu-link" data-slide="2">03. Idea Concept</a></li>
+                <li><a href="#quality" class="menu-link" data-slide="3">04. Highlights & Quality</a></li>
+                <li><a href="#portfolio-grid" class="menu-link" data-slide="4">05. Amazing </a></li>
+                <li><a href="#preferred" class="menu-link" data-slide="5">06. Preferred Works</a></li>
+                <li><a href="#contact" class="menu-link" data-slide="6">07. Contact Channels</a></li>
+                <li><a href="#thanks" class="menu-link" data-slide="7">08. Thanks / Editorial</a></li>
+                <li><a href="#branding" class="menu-link" data-slide="8">09. Focus Branding</a></li>
+                <li><a href="#favorite" class="menu-link" data-slide="9">10. Favorite Gallery</a></li>
+                <li><a href="#service" class="menu-link" data-slide="10">11. Service Suite</a></li>
+                <li><a href="#best-service" class="menu-link" data-slide="11">12. Core Services</a></li>
+            </ul>
+        </nav>
+        <div class="menu-footer">
+            <p>© 2026 SHOT ON SALAH . ALL RIGHTS RESERVED.</p>
+            <p>INSTAGRAM / BEHANCE / TWITTER</p>
+        </div>
+    </div>
+    <!-- Navigation Scroll Progress Dots -->
+    <div class="scroll-dots">
+        <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+        <button class="dot" data-slide="3" aria-label="Slide 4"></button>
+        <button class="dot" data-slide="4" aria-label="Slide 5"></button>
+        <button class="dot" data-slide="5" aria-label="Slide 6"></button>
+        <button class="dot" data-slide="6" aria-label="Slide 7"></button>
+        <button class="dot" data-slide="7" aria-label="Slide 8"></button>
+        <button class="dot" data-slide="8" aria-label="Slide 9"></button>
+        <button class="dot" data-slide="9" aria-label="Slide 10"></button>
+        <button class="dot" data-slide="10" aria-label="Slide 11"></button>
+        <button class="dot" data-slide="11" aria-label="Slide 12"></button>
+    </div>
+    <!-- Main Slideshow Container -->
+    <main class="slides-container" id="slides-container">
+        <!-- SLIDE 1: Hero (LENZ / 2023) -->
+        <section id="hero" class="slide dark-theme" data-index="0">
+            <div class="hero-left">
+                <div class="hero-header">
+                    <span class="header-link">PHOTOGRAPHY</span>
+                    <span class="header-link"></span>
+                </div>
+                <div class="hero-title-wrap">
+                    <h1 class="hero-title">SHOT ON SALAH <br></h1>
+                    <p class="hero-subtitle">PHOTOGRAPHY </p>
+                </div>
+                <!-- <div class="hero-footer">
+                    <span class="web-link">WWW.YOURWEBSITE.COM</span>
+                </div> -->
+            </div>
+            <div class="image-gallery" style="display: flex; height: 100%;">
+        <img src="salah--.jpg" alt="Temple Look 1" style="width: 100%; object-fit: cover;">
+    </div>
+            <!-- <div class="hero-right">
+                <div class="image-reveal-wrapper">
+                    <img src="salah--.jpg" alt="Lenz Hero Model Portrait" class="reveal-img">
+                </div>
+                <span class="hello-label">HELLO</span>
+            </div> -->
+        </section>
+        <!-- SLIDE 2: Welcome To Our Portfolio -->
+        <section id="welcome" class="slide light-theme" data-index="1">
+            <div class="welcome-left">
+                <!-- <div class="welcome-top-img">
+                    <img src="assets/welcome.png" alt="Portfolio Welcome Model">
+                </div> -->
+                <div class="welcome-top-img">
+    <div class="image-gallery" style="display: flex; height: 100%;">
+        <img src="wedding---1.jpg" alt="Temple Look 1" style="width: 50%; object-fit: cover;">
+        <img src="wedding---2.jpg" alt="Temple Look 2" style="width: 50%; object-fit: cover;">
+    </div>
+</div>     
+        <div class="welcome-bottom-row">
+                <div class="mini-img-card">
+                        <img src="BAGAVATHI---.jpg" alt="Concept Preview">
+                  </div>
+                  <div class="mini-img-card">
+                     <img src="nature---.jpg" alt="Architecture Preview">
+              </div>
+                 <div class="welcome-stats">
+                    <span class="stat-num">250+</span>
+                        <span class="stat-label">Our Collection</span>
+                    </div>
+                </div>
+            </div>
+            <div class="welcome-right">
+                <div class="welcome-content">
+                    <h2 class="section-title">Welcome To<br>Our Portfolio</h2>
+                    <div class="decor-line"></div>
+                    <p class="desc-highlight">I specialize in crafting visual stories that celebrate culture, tradition, and grace. 
+        Each frame is designed to capture the authentic beauty of the moment, 
+    </p></p>
+                    <p class="desc-text">blending classic aesthetics with 
+        a modern artistic vision to create portraits that truly stand the test of time.</p>
+                </div>
+            </div>
+        </section>
+        <!-- SLIDE 3: What Is My Idea Concept -->
+        <section id="concept" class="slide light-theme" data-index="2">
+            <div class="concept-left">
+                <div class="concept-content">
+                    <h2 class="section-title">What Is My<br>Idea Concept</h2>
+                    <div class="decor-line"></div>
+                    <div class="concept-black-box">
+                        <h3>About Photography</h3>
+                        <p>Creating art through every look. Blending traditional elegance with a modern touch to tell your unique story</p>
+                        <span class="box-date">JANUARY, 20th 2023</span>
+                    </div>
+                </div>
+            </div>
+            <div class="concept-right">
+                <div class="image-reveal-wrapper">
+                    <img src="wedding---3.jpg" alt="Concept Artwork" class="reveal-img">
+                </div>
+            </div>
+        </section>
+        <!-- SLIDE 4: The Quality I Highlight -->
+        <section id="quality" class="slide split-theme" data-index="3">
+            <div class="quality-top-dark">
+                <div class="quality-cards">
+                    <div class="quality-card">
+                        <div class="card-img-wrap">
+                            <img src="wedding---4.jpg" alt="Creative portrait 1">
+                        </div>
+                    </div>
+                    <div class="quality-card">
+                        <div class="card-img-wrap">
+                            <img src="wedding---5.jpg" alt="Creative portrait 2">
+                        </div>
+                    </div>
+                    <div class="quality-card">
+                        <div class="card-img-wrap">
+                            <img src="wedding---6.jpg" alt="Creative portrait 3">
+                        </div>
+                    </div>
+                    <div class="quality-card">
+                        <div class="card-img-wrap">
+                            <img src="wedding---7.jpg" alt="Creative portrait 4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="quality-bottom-light">
+                <div class="quality-content-left">
+                    <h2 class="section-title">The Quality<br>I Highlight</h2>
+                    <div class="decor-line"></div>
+                </div>
+                <div class="quality-content-right">
+                    <div class="quality-col">
+                        <h4>Quality 01</h4>
+                        <p>Blending traditional elegance with a modern touch to capture your unique story.</p>
+                    </div>
+                    <div class="quality-col">
+                        <h4>Quality 02</h4>
+                        <p>Celebrating natural beauty through a blend of classic charm and contemporary artistry..</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SLIDE 5: Amazing Portfolio -->
+        <section id="portfolio-grid" class="slide light-theme" data-index="4">
+            <div class="portfolio-grid-left">
+                <div class="portfolio-intro">
+                    <h2 class="section-title">Amazing<br></h2>
+                    <div class="portfolio-number">04/32</div>
+                    <p class="portfolio-subtitle">Archive Issue</p>
+                    <p class="desc-text">Bringing your vision to life through creative artistry and timeless style</p>
+                    <a href="#" class="btn-more">More Image <span class="arrow">→</span></a>
+                </div>
+            </div>
+            <div class="portfolio-grid-right">
+                <div class="gallery-9grid">
+                    <div class="grid-item"><img src="wedding---8(1).jpg" alt="Gallery 1"></div>
+                    <div class="grid-item"><img src="wedding---9 (3).jpg" alt="Gallery 2"></div>
+                    <div class="grid-item"><img src="wedding---10.jpg" alt="Gallery 3"></div>
+                    <div class="grid-item"><img src="wedding---11 (3).jpg" alt="Gallery 4"></div>
+                    <div class="grid-item"><img src="wedding---13(4).jpg" alt="Gallery 5"></div>
+                    <div class="grid-item"><img src="wedding---12(2).jpg" alt="Gallery 6"></div>
+                    <!-- <div class="grid-item"><img src="wedding---14(1).jpg" alt="Gallery 7"></div>
+                    <div class="grid-item"><img src="assets/grid.png" alt="Gallery 8"></div>
+                    <div class="grid-item"><img src="assets/hero.png" alt="Gallery 9"></div> -->
+                </div>
+            </div>
+        </section>
+        <!-- SLIDE 6: My Preferred Portfolio -->
+        <section id="preferred" class="slide dark-theme" data-index="5">
+            <div class="grid-item portraits col-span-1 row-span-2 reveal-item">
+  <div class="portfolio-card tilt-element" data-tilt-scale="1.03">
+    <div class="card-image-wrapper">
+      <video class="portfolio-img" autoplay loop muted playsinline poster="cover1.jpg">
+        <source src="wedding-reel--1.MP4" type="video/mp4">
+      </video>
+      <div class="card-overlay">
+        <div class="card-meta">
+          </div>
+        <span class="card-arrow">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+
+            <!-- <div class="preferred-left">
+                <div class="collage-grid">
+                    <div class="collage-item main-img">
+                        <img src="assets/concept.png" alt="Preferred main img">
+                    </div>
+                    <div class="collage-item sub-img-1">
+                        <img src="assets/hero.png" alt="Preferred sub 1">
+                    </div>
+                    <div class="collage-item sub-img-2">
+                        <img src="assets/welcome.png" alt="Preferred sub 2">
+                    </div>
+                    <div class="collage-item sub-img-3">
+                        <img src="assets/grid.png" alt="Preferred sub 3">
+                    </div>
+                </div>
+            </div> -->
+            <div class="preferred-right">
+                <div class="preferred-content">
+                    <h2 class="section-title">My Preferred<br>Portfolio</h2>
+                    <div class="decor-line"></div>
+                    <p class="desc-highlight">Transforming your vision into art, one elegant detail at a time</p>
+                    <!-- <ul class="portfolio-list">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16">
+                                <polyline points="20 6 9 17 4 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Portfolio 01
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16">
+                                <polyline points="20 6 9 17 4 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Portfolio 02
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16">
+                                <polyline points="20 6 9 17 4 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Portfolio 03
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16">
+                                <polyline points="20 6 9 17 4 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Portfolio 04
+                        </li>
+                    </ul> -->
+                </div>
+            </div>
+        </section>
+        <!-- SLIDE 7: My Contact -->
+        <!-- <section id="contact" class="slide light-theme" data-index="6">
+            <div class="contact-left">
+                <div class="contact-content">
+                    <h2 class="section-title">My Contact</h2>
+                    <div class="decor-line"></div>
+                    
+                    <div class="contact-info">
+                        <div class="contact-group">
+                            <span class="info-label">Website</span>
+                            <span class="info-value">www.yourwebsite.com</span>
+                        </div>
+                        <div class="contact-group">
+                            <span class="info-label">Email</span>
+                            <span class="info-value">yourname@email.com</span>
+                        </div>
+                        <div class="contact-group">
+                            <span class="info-label">Telephone</span>
+                            <span class="info-value">(+12) 456 678 900</span>
+                        </div>
+                        <div class="contact-group">
+                            <span class="info-label">Address</span>
+                            <span class="info-value">123 Street, Number City 123</span>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+            <!-- <div class="contact-right">
+                <div class="contact-collage">
+                    <div class="contact-box-img-1">
+                        <img src="assets/welcome.png" alt="Contact model small">
+                    </div>
+                    <div class="contact-box-img-2">
+                        <img src="assets/hero.png" alt="Contact model mini">
+                    </div>
+                    <div class="contact-box-img-main">
+                        <img src="assets/concept.png" alt="Contact model main">
+                    </div>
+                </div>
+            </div> -->
+        </section>
+        <!-- SLIDE 8: Thank's For Watching -->
+        <!-- <section id="thanks" class="slide light-theme" data-index="7">
+            <div class="thanks-top">
+                <div class="thanks-media-grid">
+                    <div class="thanks-media-item">
+                        <img src="assets/welcome.png" alt="Thanks media 1">
+                    </div>
+                    <div class="thanks-quote-item">
+                        <span class="quote-icon">“</span>
+                        <p class="quote-text">Photography has meaning in it</p>
+                        <span class="quote-icon">”</span>
+                    </div>
+                    <div class="thanks-media-item">
+                        <img src="assets/hero.png" alt="Thanks media 2">
+                    </div>
+                </div>
+            </div>
+             <div class="thanks-bottom"> 
+                <div class="thanks-content-left">
+                    <h2 class="section-title">Thank's For<br>Watching</h2>
+                    <div class="decor-line"></div>
+                </div>
+                <div class="thanks-content-right">
+                    <p class="desc-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes.</p>
+                    <span class="thanks-address">123 Street, Number City 123</span>
+                </div>
+            </div>
+        </section> -->
+        <!-- SLIDE 9: My Focus Branding -->
+        <!-- <section id="branding" class="slide light-theme" data-index="8">
+            <div class="branding-left">
+                <div class="branding-content">
+                    <h2 class="section-title">My Focus<br>Branding</h2>
+                    <div class="decor-line"></div>
+                    
+                    <ol class="branding-steps">
+                        <li>
+                            <span class="step-num">01.</span>
+                            <p class="step-desc">Lorem ipsum dolor sit amet, adipiscing elit. Aenean commodo ligula.</p>
+                        </li>
+                        <li>
+                            <span class="step-num">02.</span>
+                            <p class="step-desc">Lorem ipsum dolor sit amet, adipiscing elit. Aenean commodo ligula.</p>
+                        </li>
+                        <li>
+                            <span class="step-num">03.</span>
+                            <p class="step-desc">Lorem ipsum dolor sit amet, adipiscing elit. Aenean commodo ligula.</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+            <div class="branding-right">
+                <div class="branding-collage">
+                    <div class="brand-img-main">
+                        <img src="assets/hero.png" alt="Branding model 1">
+                    </div>
+                    <div class="brand-img-side-wrap">
+                        <div class="brand-img-side-top">
+                            <img src="assets/concept.png" alt="Branding model 2">
+                        </div>
+                        <div class="brand-img-side-bottom">
+                            <img src="assets/welcome.png" alt="Branding model 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+        <!-- SLIDE 10: My Favorite -->
+        <!-- <section id="favorite" class="slide light-theme" data-index="9">
+            <div class="favorite-left">
+                <h2 class="vertical-title">My Favorite</h2>
+            </div>
+            <div class="favorite-center">
+                <div class="fav-media-wrap">
+                    <img src="assets/grid.png" alt="Favorite view 1">
+                </div>
+                <div class="fav-media-wrap">
+                    <img src="assets/concept.png" alt="Favorite view 2">
+                </div>
+            </div>
+            <div class="favorite-right">
+                <div class="fav-text-block">
+                    <h4>My Favorite Photo 01</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.</p>
+                </div>
+                <div class="fav-text-block">
+                    <h4>My Favorite Photo 02</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.</p>
+                </div>
+            </div>
+        </section> -->
+        <!-- SLIDE 11: Our Service -->
+        <!-- <section id="service" class="slide light-theme" data-index="10">
+            <div class="service-top">
+                <div class="service-top-left">
+                    <h2 class="section-title">Our Service</h2>
+                    <div class="decor-line"></div>
+                </div>
+                <div class="service-top-right">
+                    <div class="service-box">
+                        <div class="service-box-header">
+                            <svg viewBox="0 0 24 24" width="20" height="20">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                            </svg>
+                            <h4>Service 01</h4>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                    </div>
+                    <div class="service-box">
+                        <div class="service-box-header">
+                            <svg viewBox="0 0 24 24" width="20" height="20">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                            </svg>
+                            <h4>Service 02</h4>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                    </div>
+                </div>
+            </div> -->
+            <!-- <div class="service-bottom">
+                <div class="service-media-grid">
+                    <div class="service-media-card">
+                        <img src="assets/welcome.png" alt="Service profile 1">
+                    </div>
+                    <div class="service-media-card">
+                        <img src="assets/concept.png" alt="Service profile 2">
+                    </div>
+                    <div class="service-media-card">
+                        <img src="assets/hero.png" alt="Service profile 3">
+                    </div>
+                </div>
+            </div> -->
+        </section>
+        <!-- SLIDE 12: Our Best Service -->
+        <section id="best-service" class="slide dark-theme" data-index="11">
+            <div class="best-service-top">
+                <div class="best-gallery">
+                    <div class="best-gallery-item">
+                        <img src="wedding---15 (1).jpg" alt="Best Service Photo 1">
+                    </div>
+                    <div class="best-gallery-item">
+                        <img src="wedding---16(2).jpg" alt="Best Service Photo 2">
+                    </div>
+                    <div class="best-gallery-item">
+                        <img src="wedding---17 (1).jpg" alt="Best Service Photo 3">
+                    </div>
+                    <div class="best-gallery-item">
+                        <img src="wedding---18 (2).jpg" alt="Best Service Photo 4">
+                    </div>
+                </div>
+            </div>
+            <div class="best-service-bottom">
+                <div class="best-service-left">
+                    <h2 class="section-title">Our Best<br>Service</h2>
+                    <div class="decor-line"></div>
+                </div>
+                <a href="https://wa.me/9019886285?text=Hi,%20I%20am%20interested%20in%20your%20services." class="contact-btn" target="_blank">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="margin-right: 8px;">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.996c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.005 0C5.37 0 .002 5.368.002 12.006c0 2.092.548 4.135 1.59 5.928L0 24l6.236-1.637a11.82 11.82 0 005.77 1.477h.005c6.635 0 12.003-5.368 12.003-12.005 0-3.21-1.249-6.233-3.518-8.502z"/>
+    </svg>
+    Message Me
+</a>
+                <!-- <div class="best-service-right">
+                    <div class="best-service-list">
+                        <div class="best-service-item">
+                            <div class="best-service-header">
+                                <svg class="service-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                                    <circle cx="12" cy="13" r="4"/>
+                                </svg>
+                                <h4>Service 01</h4>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                        </div>
+                        <div class="best-service-item">
+                            <div class="best-service-header">
+                                <svg class="service-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                    <line x1="8" y1="21" x2="16" y2="21"/>
+                                    <line x1="12" y1="17" x2="12" y2="21"/>
+                                </svg>
+                                <h4>Service 02</h4>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                        </div>
+                        <div class="best-service-item">
+                            <div class="best-service-header">
+                                <svg class="service-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                </svg>
+                                <h4>Service 03</h4>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                        </div>
+                        <div class="best-service-item">
+                            <div class="best-service-header">
+                                <svg class="service-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="18" y1="20" x2="18" y2="10"/>
+                                    <line x1="12" y1="20" x2="12" y2="4"/>
+                                    <line x1="6" y1="20" x2="6" y2="14"/>
+                                </svg>
+                                <h4>Service 04</h4>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+    </main>
+    <!-- Project Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
